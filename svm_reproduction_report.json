@@ -1,0 +1,23 @@
+{
+  "dataset_sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+  "sklearn": "1.8.0",
+  "best_params": {
+    "classifier__C": 10,
+    "classifier__gamma": "scale",
+    "classifier__kernel": "linear"
+  },
+  "cv_macro_f1": 0.5108,
+  "test_macro_f1": 0.5093,
+  "accuracy": 0.6565,
+  "confusion_matrix": [
+    [
+      177,
+      72
+    ],
+    [
+      29,
+      16
+    ]
+  ],
+  "average_precision": 0.1494
+}
